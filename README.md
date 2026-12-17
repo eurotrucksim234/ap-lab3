@@ -31,3 +31,9 @@
 | Второстепенная | LEDR1, LEDR0 | LEDR3, LEDR2 | LEDG1, LEDG0 |
 
 SW0 = 1 включает ночной режим (мигает жёлтый), KEY0 — сброс процессора.
+
+## Запуск на плате
+
+1. Подключить DE1 через разъём BLASTER, переключатель RUN/PROG в положение RUN.
+2. Quartus II: Tools → Programmer → Add File `output_files/lab3.sof` → Start.
+3. Eclipse (workspace `C:\quartus\lab3\software`): правый щелчок `traffic` → Run As → Nios II Hardware.
