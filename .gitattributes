@@ -1,0 +1,5 @@
+# Eclipse Nios II открывает исходники в кодировке Windows-1251,
+# в репозитории файл хранится в UTF-8, чтобы на GitHub читался русский текст
+software/traffic/main.c working-tree-encoding=CP1251
+*.sof binary
+*.elf binary

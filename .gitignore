@@ -1,0 +1,30 @@
+# Служебные папки и файлы Quartus II, которые пересоздаются при компиляции
+db/
+incremental_db/
+*.qws
+*.bak
+*.flock
+
+# Система nios_system генерируется в Qsys (Generate) из nios_system.qsys
+nios_system/
+nios_system.bsf
+nios_system.cmp
+nios_system.html
+nios_system_generation*.rpt
+
+# Из результатов компиляции храним только прошивку и журнал загрузки
+output_files/*
+!output_files/lab3.sof
+!output_files/lab3_programmer.log
+
+# Программа: храним исходник, Makefile и готовый traffic.elf
+software/traffic/obj/
+software/traffic/*.map
+software/traffic/*.objdump
+software/traffic/*.log
+
+# BSP пересоздаётся из settings.bsp (Nios II -> Generate BSP)
+software/traffic_bsp/*
+!software/traffic_bsp/settings.bsp
+!software/traffic_bsp/.project
+!software/traffic_bsp/.cproject
