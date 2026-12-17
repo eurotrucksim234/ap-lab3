@@ -1,0 +1,12 @@
+Info: Running Quartus II 64-Bit Programmer
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+Info: Command: quartus_pgm -c "USB-Blaster [USB-0]" -m JTAG -o p;C:/quartus/lab3/output_files/lab3.sof@1
+Info (213045): Using programming cable "USB-Blaster [USB-0]"
+Info (213011): Using programming file C:/quartus/lab3/output_files/lab3.sof with checksum 0x00340077 for device EP2C20F484@1
+Info (209060): Started Programmer operation at Thu Dec 03 16:31:49 2026
+Info (209016): Configuring device index 1
+Info (209017): Device 1 contains JTAG ID code 0x020B30DD
+Info (209007): Configuration succeeded -- 1 device(s) configured
+Info (209011): Successfully performed operation(s)
+Info (209061): Ended Programmer operation at Thu Dec 03 16:31:50 2026
+Info: Quartus II 64-Bit Programmer was successful. 0 errors, 0 warnings
